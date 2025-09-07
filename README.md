@@ -1,1 +1,1 @@
-# Mon projet hôtel
+# Mon projet
